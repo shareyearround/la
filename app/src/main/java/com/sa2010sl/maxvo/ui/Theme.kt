@@ -5,7 +5,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-val sa2010slBlue = Color(0x7DF9FF)
+val sa2010slBlue = Color(0xFF7DF9FF)
 val sa2010slBg = Color(0xFF111111)
 val sa2010slCard = Color(0xFF1C1C1C)
 val sa2010slKey = Color(0xFF2A2A2A)
