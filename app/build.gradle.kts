@@ -29,7 +29,7 @@ android {
     }
 
     signingConfigs {
-        val storePath = signingValue("storeFile", "sa2010sl.jks")
+        val storePath = signingValue("sa2010sl.jks")
         if (storePath != null) {
             create("release") {
                 storeFile = file(storePath)
