@@ -150,7 +150,7 @@ class BoostService : Service() {
         val output = OutputMonitor.current.value
         val db = prefs.gainMb(output) / 100f
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_boost)
+            .setSmallIcon(android.R.drawable.ic_lock_silent_mode_off)
             .setContentTitle("maXvo")
             .setContentText("${output.label} · boost ${prefs.percentFor(output)}%  (+${"%.1f".format(db)} dB)")
             .setContentIntent(open)
