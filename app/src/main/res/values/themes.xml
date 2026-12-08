@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SA2010SLmaXvo" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/maxvo_bg</item>
+        <item name="android:statusBarColor">@color/maxvo_bg</item>
+        <item name="android:navigationBarColor">@color/maxvo_bg</item>
+    </style>
+    <color name="maxvo_bg">#FF111111</color>
+    <color name="icon_bg">#FF0A0806</color>
+    <color name="maxvo_yellow">#7DF9FF</color>
+</resources>
