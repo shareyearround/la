@@ -133,7 +133,7 @@ fun BoostScreen() {
         else -> BoostPrefs.NORMAL_MAX_MB
     }
     val db = boost * maxMb / 100 / 100f
-    val accent = sa2010slYellow
+    val accent = sa2010slBlue
 
     Column(
         modifier = Modifier
@@ -333,7 +333,7 @@ text = {
                 TextButton(onClick = {
                     prefs.safetyNoticeSeen = true
                     showSafety = false
-                }) { Text("Saya paham", color = sa2010slYellow) }
+                }) { Text("Saya paham", color = sa2010slBlue) }
             }
         )
     }
@@ -443,7 +443,7 @@ private fun RowScope.ModeButton(
             .height(64.dp)
             .clip(RoundedCornerShape(18.dp))
             .background(if (selected) Color(0xFF1C1808) else sa2010slCard)
-            .border(1.dp, if (selected) sa2010slYellow else Color(0xFF262626), RoundedCornerShape(18.dp))
+            .border(1.dp, if (selected) sa2010slBlue else Color(0xFF262626), RoundedCornerShape(18.dp))
             .alpha(if (enabled) 1f else 0.4f)
             .clickable(enabled = enabled, onClick = onClick)
     ) {
