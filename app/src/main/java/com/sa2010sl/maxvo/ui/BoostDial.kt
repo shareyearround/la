@@ -68,7 +68,7 @@ fun BoostDial(
     Box(
         modifier = modifier
             .size(300.dp)
-            .semantics { contentDescription = "Boost $percent persen. Seret cincin untuk mengubahnya.",
+            .semantics { contentDescription = "Boost $percent persen. Seret cincin untuk mengubahnya."},
         contentAlignment = Alignment.Center
     ) {
         Canvas(
