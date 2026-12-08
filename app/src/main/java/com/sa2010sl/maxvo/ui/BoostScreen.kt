@@ -148,7 +148,7 @@ fun BoostScreen() {
         // Header
         Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Image(
-                painter = painterResource(R.drawable.boost_logo),
+                painterResource(android.R.drawable.ic_lock_silent_mode_off),
                 contentDescription = null,
                 modifier = Modifier.size(40.dp).clip(RoundedCornerShape(12.dp))
             )
