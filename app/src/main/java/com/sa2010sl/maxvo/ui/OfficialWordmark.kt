@@ -14,10 +14,12 @@ import com.sa2010sl.maxvo.R
  */
 @Composable
 fun OfficialWordmark(dark: Boolean, modifier: Modifier = Modifier) {
-    Image(
-        painter = painterResource(if (dark) R.drawable.numio_wordmark_on_dark else R.drawable.numio_wordmark_on_light),
-        contentDescription = "SA2010SL",
-        contentScale = ContentScale.Fit,
-        modifier = modifier,
+    Text(
+        text = "numio",
+        color = if (dark) Color.White else Color.Black,
+        fontWeight = FontWeight.Bold,
+        fontSize = 24.sp,
+        letterSpacing = (-0.5).sp,
+        modifier = modifier
     )
 }
