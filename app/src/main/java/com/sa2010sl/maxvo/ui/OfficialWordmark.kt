@@ -19,7 +19,7 @@ import androidx.compose.ui.unit.sp
 @Composable
 fun OfficialWordmark(dark: Boolean, modifier: Modifier = Modifier) {
     Text(
-        text = "numio",
+        text = "SA2010SL",
         color = if (dark) Color.White else Color.Black,
         fontWeight = FontWeight.Bold,
         fontSize = 24.sp,
